@@ -564,4 +564,9 @@ h1 .ks,h2 .ks{text-wrap:balance}
 .svc-works .pf-row li{flex-basis:44%}
 .svc-works .pf-item img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover}
 @media(min-width:720px){.svc-works .pf-row li{flex-basis:23%}}
+.svc-guide ol{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.svc-guide li{background:var(--bg-card);border:1px solid var(--line-soft);padding:20px 22px}
+.svc-guide h3{font-size:16px;line-height:1.5;color:var(--accent-dark);margin-bottom:8px}
+.svc-guide li p{font-size:14.5px;line-height:1.75}
+@media(min-width:900px){.svc-guide ol{grid-template-columns:repeat(3,1fr)}}
 /* ▲ designer_extras */
